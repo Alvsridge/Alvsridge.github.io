@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start a project — Alvsridge</title>
+  <meta name="description" content="Tell us what you'd like built. We'll scope it with you and put a fixed price in writing before any work begins." />
+  <meta name="theme-color" content="#F0EEE6" />
+  <link rel="canonical" href="https://alvsridge.com/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="media/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="media/favicon.png" />
+  <link rel="apple-touch-icon" href="media/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Alvsridge" />
+  <meta property="og:title" content="Start a project — Alvsridge" />
+  <meta property="og:description" content="Safe, practical AI for small businesses." />
+  <meta property="og:url" content="https://alvsridge.com/contact.html" />
+  <meta property="og:image" content="https://alvsridge.com/media/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 180 164">
+      <g stroke-width="8" stroke-linejoin="round">
+        <polygon points="90,6 6,158 42,158 90,78" style="fill:var(--mark-l);stroke:var(--mark-l)" />
+        <polygon points="90,6 174,158 138,158 90,78" style="fill:var(--mark-r);stroke:var(--mark-r)" />
+        <polygon points="90,118 66,158 114,158" style="fill:var(--mark-r);stroke:var(--mark-r)" />
+      </g>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="lockup" href="./" aria-label="Alvsridge home">
+        <svg class="mark" width="34" height="31" aria-hidden="true"><use href="#mark" /></svg>
+        <span>Alvsridge</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="./#offer">What we offer</a>
+        <a href="./#how-it-works">How it works</a>
+        <a href="./#about">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap contact">
+      <div class="intro">
+        <h1>Start a project.</h1>
+        <p>Tell us what you'd like built, or which kit would help you most. We'll reply by email to talk it through.</p>
+        <ul class="expect">
+          <li><strong>Map the route</strong>We talk through what you need and what done looks like.</li>
+          <li><strong>See it in writing</strong>You get the scope and a fixed price before any work begins.</li>
+          <li><strong>Decide at your own pace</strong>What happens next is up to you.</li>
+        </ul>
+      </div>
+
+      <form class="form" id="contact-form" action="https://formspree.io/f/xaeozdyz" method="POST">
+        <input type="hidden" name="_subject" value="Alvsridge: project enquiry" />
+        <div class="hp" aria-hidden="true">
+          <label for="gotcha">Leave this field empty</label>
+          <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="business">Business name <span class="opt">(optional)</span></label>
+          <input id="business" name="business" type="text" autocomplete="organization" />
+        </div>
+        <div class="field">
+          <label for="message">What would you like built?</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send request</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="lockup" href="./" aria-label="Alvsridge home">
+        <svg class="mark" width="26" height="24" aria-hidden="true"><use href="#mark" /></svg>
+        <span>Alvsridge</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="./#how-it-works">How it works</a>
+        <a href="./#about">About</a>
+        <a href="./#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://www.linkedin.com/in/brayan-villatoro/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <div>© <span data-year>2026</span> Alvsridge</div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
