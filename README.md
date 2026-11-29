@@ -1,3 +1,3 @@
 # Alvsridge.github.io
 
-Company website for Alvsridge, served by GitHub Pages at https://alvsridge.com.
+Company website for Alvs Ridge, served by GitHub Pages at https://alvsridge.com.
